@@ -4,8 +4,13 @@ import { ListComponent } from './list/list.component';
 export const routes: Routes = [
     {
         path: '',
-        component: ListComponent
+        component: ListComponent,
     },
+    {
+        path: ':name',
+        loadComponent: ()=>import('./details/details.component'),
+    },
+    
     {
         path: '**',
         redirectTo:'',
