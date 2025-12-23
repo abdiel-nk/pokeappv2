@@ -18,7 +18,7 @@ import { RouterLink } from '@angular/router';
             <img 
               width="200"
               height="200"
-              [src]="pokemon.sprites.front_default"
+              [ngSrc]="pokemon.sprites.front_default"
               [alt]="name()"
             >
             <h1 class="title">{{name() | titlecase}}</h1>
